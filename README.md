@@ -75,6 +75,9 @@ The goal of this project is to demonstrate data analysis, visualization, and bus
 * Data Modeling
 
 ---
+## 📸 Dashboard Preview
+
+![Dashboard](./dashboard.png)
 
 ## 📂 Dataset Description
 
